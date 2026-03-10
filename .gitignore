@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Audio / meeting data
+*.wav
+*.mp3
+~/meeting-notes/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

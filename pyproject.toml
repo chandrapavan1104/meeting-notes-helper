@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-notes-helper"
+version = "0.1.0"
+description = "Capture, transcribe, and summarize meetings locally on macOS"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "click>=8.0.0",
+    "numpy>=1.24.0",
+    "sounddevice>=0.4.6",
+    "soundfile>=0.12.0",
+    "faster-whisper>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+notes = "meeting_notes.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
